@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Déroulé pédagogique — Formation PowerShell TSSR sur 4 jours. Progression débutant → intermédiaire → expert. MODE 83, Draguignan.">
+  <meta name="author" content="MODE 83 — Formation TSSR">
+  <meta name="theme-color" content="#0a0e27">
+  
+
+  <!-- Bootstrap 5.3.0 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  
+  <!-- Favicon principal -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+
+  <!-- Version haute résolution -->
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192x192.png">
+
+  <!-- Option WebP moderne -->
+  <link rel="icon" type="image/webp" href="images/favicon-400x400.webp">
+
+  <!-- Compatibilité Apple -->
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+
+
+  <title>Déroulé pédagogique PowerShell TSSR — 4 Jours | MODE 83</title>
+  
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    
+  </style>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+  <div class="progress-bar-fixed" id="progressBar" role="progressbar" aria-label="Progression de lecture" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+
+  <!-- ============================================
+       HEADER
+       ============================================ -->
+  <header class="site-header" role="banner">
+    <nav class="navbar navbar-expand-lg" role="navigation" aria-label="Navigation principale">
+      <div class="container">
+        <a class="navbar-brand-custom" href="#top" aria-label="Accueil">
+          <span class="brand-icon" aria-hidden="true"><i class="bi bi-calendar3"></i></span>
+          <span>Déroulé <span style="color:var(--ps-gold);">Pédagogique</span> TSSR</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+          aria-controls="mainNav" aria-expanded="false" aria-label="Afficher le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-1">
+            <li class="nav-item"><a class="nav-link-custom" href="#vue-ensemble">Vue d'ensemble</a></li>
+            <li class="nav-item"><a class="nav-link-custom" href="#jour1">Jour 1</a></li>
+            <li class="nav-item"><a class="nav-link-custom" href="#jour2">Jour 2</a></li>
+            <li class="nav-item"><a class="nav-link-custom" href="#jour3">Jour 3</a></li>
+            <li class="nav-item"><a class="nav-link-custom" href="#jour4">Jour 4</a></li>
+            <li class="nav-item"><a class="nav-link-custom" href="#objectifs">Objectifs</a></li>
+          </ul>
+          <button class="theme-toggle ms-lg-3" id="themeToggle" aria-label="Basculer thème" title="Changer de thème">
+            <i class="bi bi-moon-stars-fill" id="themeIcon" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============================================
+       HERO
+       ============================================ -->
+  <section class="hero" id="top" role="region" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-content">
+      <div class="hero-badge">
+        <i class="bi bi-calendar-week-fill" aria-hidden="true"></i>
+        <span>Formation MODE 83 — Draguignan · PowerShell TSSR session <script>document.write(new Date().getFullYear());</script> · 4 jours</span>
+      </div>
+      <h1 id="hero-title">Déroulé pédagogique<br>PowerShell TSSR session <script>document.write(new Date().getFullYear());</script> — 4 Jours</h1>
+      <p class="hero-subtitle">
+        Progression guidée sur 4 journées complètes : de la <strong>découverte de PowerShell</strong>
+        jusqu'à la maîtrise <strong>expert avec modules, <br> tests et rapports HTML</strong>. <br>
+        Chaque journée s'appuie sur la précédente pour construire une montée en compétence fluide et durable.
+      </p>
+
+      <div class="hero-stats" role="list">
+        <div class="hero-stat" role="listitem">
+          <span class="hero-stat-value">4</span>
+          <span class="hero-stat-label">Jours de formation</span>
+        </div>
+        <div class="hero-stat" role="listitem">
+          <span class="hero-stat-value">28h</span>
+          <span class="hero-stat-label">Volume horaire total</span>
+        </div>
+        <div class="hero-stat" role="listitem">
+          <span class="hero-stat-value">3</span>
+          <span class="hero-stat-label">Niveaux progressifs</span>
+        </div>
+        <div class="hero-stat" role="listitem">
+          <span class="hero-stat-value">3</span>
+          <span class="hero-stat-label">Projets finaux</span>
+        </div>
+      </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-logo-wrap">
+          <div class="hero-halo"></div>
+          <div class="hero-ring"></div>
+          <div class="hero-ring-2"></div>
+          <div class="hero-dots">
+            <span class="hero-dot hero-dot-1"></span>
+            <span class="hero-dot hero-dot-2"></span>
+            <span class="hero-dot hero-dot-3"></span>
+          </div>
+          <img
+            src="images/favicon-400x400.webp"
+            alt="Maîtrisez PowerShell comme un vrai technicien TSSR — MODE 83"
+            class="hero-logo-img"
+            width="400"
+            height="400"
+            loading="eager"
+            decoding="async"
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" role="main">
+  <div class="container">
+
+    <!-- ============================================
+         VUE D'ENSEMBLE
+         ============================================ -->
+    <section class="section-block" id="vue-ensemble" aria-labelledby="ens-title">
+      <div class="section-number">00 — Vue d'ensemble</div>
+      <div class="section-title">
+        <div class="section-icon gold" aria-hidden="true"><i class="bi bi-map-fill"></i></div>
+        <h2 id="ens-title">Architecture de la formation</h2>
+      </div>
+
+      <div class="glass-card fade-in">
+        <h3>🗺️ La progression sur 4 jours</h3>
+        <p>
+          La formation suit une <strong>progression pédagogique en trois niveaux</strong> répartis sur quatre journées. <br>
+          Chaque module s'appuie sur ce qui a été acquis la veille : <br> on ne passe au niveau suivant
+          qu'après avoir validé les acquis par un exercice ou un projet.
+        </p>
+
+        <div class="progression-strip" role="img" aria-label="Progression débutant → intermédiaire → expert sur 4 jours">
+          <div class="prog-segment prog-deb">
+            <i class="bi bi-1-circle-fill" aria-hidden="true"></i>
+            <span>Débutant</span><br>
+          </div>
+          <div class="prog-arrow" aria-hidden="true"><i class="bi bi-chevron-right"></i></div>
+          <div class="prog-segment prog-deb">
+            <i class="bi bi-2-circle-fill" aria-hidden="true"></i>
+            <span>Débutant</span>
+          </div>
+          <div class="prog-arrow" aria-hidden="true"><i class="bi bi-chevron-right"></i></div>
+          <div class="prog-segment prog-int">
+            <i class="bi bi-3-circle-fill" aria-hidden="true"></i>
+            <span>Intermédiaire</span>
+          </div>
+          <div class="prog-arrow" aria-hidden="true"><i class="bi bi-chevron-right"></i></div>
+          <div class="prog-segment prog-exp">
+            <i class="bi bi-4-circle-fill" aria-hidden="true"></i>
+            <span>Expert</span>
+          </div>
+        </div>
+
+        <h3 class="mt-4">📋 Tableau récapitulatif</h3>
+        <div class="table-responsive">
+          <table class="recap-table" aria-label="Vue d'ensemble de la formation PowerShell TSSR">
+            <thead>
+              <tr>
+                <th scope="col">Journée</th>
+                <th scope="col">Niveau</th>
+                <th scope="col">Thèmes principaux</th>
+                <th scope="col">Livrables</th>
+                <th scope="col">Volume</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Jour 1</strong></td>
+                <td><span class="level-pill pill-debutant">Débutant</span></td>
+                <td>Introduction, cmdlets Verbe-Nom, navigation système, réseau de base</td>
+                <td>Exercices 1-2, scripts de diagnostic</td>
+                <td>7h</td>
+              </tr>
+              <tr>
+                <td><strong>Jour 2</strong></td>
+                <td><span class="level-pill pill-debutant">Débutant</span></td>
+                <td>Variables, conditions, boucles, cas métier, 8 exercices</td>
+                <td><code>Diagnostic-TSSR.ps1</code></td>
+                <td>7h</td>
+              </tr>
+              <tr>
+                <td><strong>Jour 3</strong></td>
+                <td><span class="level-pill pill-intermediaire">Intermédiaire</span></td>
+                <td>Pipeline avancé, PSCustomObject, fichiers/logs, réseau, fonctions, try/catch</td>
+                <td>Exercices 1-4, fonctions réutilisables</td>
+                <td>7h</td>
+              </tr>
+              <tr>
+                <td><strong>Jour 4</strong></td>
+                <td><span class="level-pill pill-intermediaire">Intermédiaire</span> + <span class="level-pill pill-expert">Expert</span></td>
+                <td>Exercices 5-8, projet Admin-TSSR, modules, registre, Pester, HTML, DSC</td>
+                <td><code>Admin-TSSR.ps1</code> · <code>AuditExpert-TSSR.ps1</code></td>
+                <td>7h</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="mt-4">🎨 Légende des types de séance</h3>
+        <div class="legend-grid" role="list">
+          <div class="legend-item" role="listitem">
+            <span class="legend-dot" style="background:var(--ps-gold)" aria-hidden="true"></span>
+            Cours magistral (CM)
+          </div>
+          <div class="legend-item" role="listitem">
+            <span class="legend-dot" style="background:var(--ps-cyan)" aria-hidden="true"></span>
+            Démonstration live
+          </div>
+          <div class="legend-item" role="listitem">
+            <span class="legend-dot" style="background:var(--ps-blue)" aria-hidden="true"></span>
+            Travaux pratiques guidés (TP)
+          </div>
+          <div class="legend-item" role="listitem">
+            <span class="legend-dot" style="background:var(--ps-green)" aria-hidden="true"></span>
+            Exercices autonomes
+          </div>
+          <div class="legend-item" role="listitem">
+            <span class="legend-dot" style="background:var(--ps-orange)" aria-hidden="true"></span>
+            Projet final
+          </div>
+          <div class="legend-item" role="listitem">
+            <span class="legend-dot" style="background:var(--ps-purple)" aria-hidden="true"></span>
+            Bilan / Synthèse
+          </div>
+        </div>
+
+        <div class="callout callout-info mt-4">
+          <i class="bi bi-info-circle-fill" aria-hidden="true"></i>
+          <div>
+            <div class="callout-title">Organisation pratique</div>
+            Chaque journée est structurée en deux demi-journées <br> (matin 3h15 · pause déjeuner 45 min · après-midi 3h45). <br>
+            Les <strong>solutions des exercices</strong> sont accessibles via code formateur (<code style="font-size: 1.1rem;">Donné par le formateur</code>). <br>
+            Les <strong>corrections de projet</strong> sont sous code séparé. <br> Toutes les commandes fonctionnent
+            en <strong>Windows PowerShell 5.1 natif</strong> — aucun module externe sauf Pester au J4.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         JOUR 1
+         ============================================ -->
+    <section class="section-block" id="jour1" aria-labelledby="j1-title">
+      <div class="section-number" data-day="1">Jour 1 — </div>
+      <div class="section-title">
+        <div class="section-icon gold" aria-hidden="true"><i class="bi bi-1-circle-fill"></i></div>
+        <h2 id="j1-title">Fondations PowerShell</h2>
+      </div>
+
+      <div class="day-header jour1 fade-in">
+        <div class="day-number">Jour 1 · 8h45 → 16h30</div>
+        <h3 class="day-title">Découverte, cmdlets et premiers diagnostics</h3>
+        <div class="day-meta">
+          <span class="level-pill pill-debutant"><i class="bi bi-mortarboard-fill"></i> Niveau Débutant</span>
+          <span class="day-meta-item"><i class="bi bi-clock-fill"></i> 7h de formation effective</span>
+          <span class="day-meta-item"><i class="bi bi-terminal-fill"></i> Cours débutant — Module 1 à 4</span>
+          <span class="day-meta-item"><i class="bi bi-check2-circle"></i> 30+ cmdlets découvertes</span>
+        </div>
+      </div>
+
+      <div class="glass-card fade-in">
+
+        <!-- MATIN J1 -->
+        <div class="timeline-half-title matin">
+          <i class="bi bi-brightness-high-fill"></i> Matin — 08h45 à 12h00
+        </div>
+
+        <div class="timeline">
+
+          <div class="session-block type-orga">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">08h45</span>
+            </div>
+            <div class="session-card">
+              <div class="break-block" style="border:none;background:none;padding:0;margin:0;">
+                <i class="bi bi-people-fill" aria-hidden="true"></i>
+                <span class="break-label">Accueil, tour de table, présentation de la formation, évaluation niveau stagiaires en PowerShell</span>
+                <span class="break-duration">30 min</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="session-block type-cm">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">09h15</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">CM</span>
+                <span class="session-duration">1h00</span>
+                <span class="session-title">01 — Introduction à PowerShell</span>
+              </div>
+              <div class="session-body">
+                <p>Qu'est-ce que PowerShell ? <br> Pourquoi c'est indispensable pour un TSSR. <br> Lancer la console, premiers réflexes.</p>
+                <ul class="session-points">
+                  <li>PowerShell vs invite de commandes : ce que PS fait en plus</li>
+                  <li>Le langage officiel d'administration Microsoft</li>
+                  <li>Ouvrir PowerShell (Win+R, ISE, VS Code)</li>
+                  <li>La logique <strong>Verbe-Nom</strong> : Get-, Set-, New-, Remove-, Start-, Stop-</li>
+                  <li>Pourquoi les recruteurs TSSR exigent PowerShell</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="session-block type-demo">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">10h30</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Démo</span>
+                <span class="session-duration">15 min</span>
+                <span class="session-title">☕ Pause + démonstration live</span>
+              </div>
+              <div class="session-body">
+                <p>Le formateur réalise un mini-script en direct : « afficher toutes les informations de la machine en 5 lignes ». <br> Les stagiaires observent et posent des questions.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="session-block type-tp">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">10h45</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Cours + TP</span>
+                <span class="session-duration">1h45</span>
+                <span class="session-title">02 — Fondamentaux : cmdlets et pipeline de base</span>
+              </div>
+              <div class="session-body">
+                <p>Les trois cmdlets à connaître absolument, puis la pratique immédiate sur les postes.</p>
+                <ul class="session-points">
+                  <li><code style="font-size: 1.1rem;">Get-Command</code>, <code style="font-size: 1.1rem;">Get-Help</code>, <code style="font-size: 1.1rem;">Get-Member</code> — le triptyque de l'autonomie</li>
+                  <li><code style="font-size: 1.1rem;">Get-Process</code>, <code style="font-size: 1.1rem;">Get-Service</code>, <code style="font-size: 1.1rem;">Clear-Host</code></li>
+                  <li>Le pipeline <code style="font-size: 1.1rem;">|</code> : enchaîner des commandes</li>
+                  <li>Complétion automatique avec Tab, historique de commandes (↑)</li>
+                  <li><strong>TP :</strong> lister les processus, filtrer, trier — premiers résultats concrets</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="break-block">
+          <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+          <span class="break-time">12h00 – 12h45</span>
+          <span class="break-label">🍽️ Pause déjeuner</span>
+          <span class="break-duration">45 min</span>
+        </div>
+
+        <!-- APRÈS-MIDI J1 -->
+        <div class="timeline-half-title apresmidi">
+          <i class="bi bi-moon-fill"></i> Après-midi — 12h45 à 16h30
+        </div>
+
+        <div class="timeline">
+
+          <div class="session-block type-tp">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">12h45</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Cours + TP</span>
+                <span class="session-duration">1h15</span>
+                <span class="session-title">03 — Navigation & manipulation de fichiers</span>
+              </div>
+              <div class="session-body">
+                <p>Explorer le système de fichiers, créer, copier, supprimer — les fondations du technicien.</p>
+                <ul class="session-points">
+                  <li><code style="font-size: 1.1rem;">Get-Location</code>, <code style="font-size: 1.1rem;">Set-Location</code>, <code style="font-size: 1.1rem;">cd</code></li>
+                  <li><code style="font-size: 1.1rem;">Get-ChildItem</code> avec <code style="font-size: 1.1rem;">-Filter</code>, <code style="font-size: 1.1rem;">-Recurse</code></li>
+                  <li><code style="font-size: 1.1rem;">New-Item</code>, <code style="font-size: 1.1rem;">Copy-Item</code>, <code style="font-size: 1.1rem;">Remove-Item</code></li>
+                  <li>Le paramètre <code style="font-size: 1.1rem;">-WhatIf</code> : simuler avant d'agir</li>
+                  <li><strong>TP :</strong> créer une arborescence <code style="font-size: 1.1rem;">C:\TSSR</code>, copier des fichiers .log</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="break-block">
+            <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+            <span class="break-time">14h00 – 14h10</span>
+            <span class="break-label">☕ Pause</span>
+            <span class="break-duration">10 min</span>
+          </div>
+
+          <div class="session-block type-tp">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">14h10</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Cours + TP</span>
+                <span class="session-duration">1h30</span>
+                <span class="session-title">04 — Réseau : diagnostic de base</span>
+              </div>
+              <div class="session-body">
+                <p>Les commandes réseau qui sauvent : tester la connectivité, lire la configuration IP, résoudre des noms DNS.</p>
+                <ul class="session-points">
+                  <li><code style="font-size: 1.1rem;">Get-NetIPAddress</code>, <code style="font-size: 1.1rem;">Get-NetAdapter</code></li>
+                  <li><code style="font-size: 1.1rem;">Test-Connection</code> (ping moderne), <code style="font-size: 1.1rem;">Test-NetConnection -Port</code></li>
+                  <li><code style="font-size: 1.1rem;">Resolve-DnsName</code>, <code style="font-size: 1.1rem;">Get-DnsClientServerAddress</code></li>
+                  <li><code style="font-size: 1.1rem;">Get-NetRoute</code> : lire la table de routage</li>
+                  <li><strong>TP :</strong> diagnostiquer la connectivité du poste, afficher l'IP et tester plusieurs ports</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="break-block">
+            <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+            <span class="break-time">15h30 – 15h40</span>
+            <span class="break-label">☕ Pause</span>
+            <span class="break-duration">10 min</span>
+          </div>
+
+          <div class="session-block type-exercice">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">15h40</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Exercices</span>
+                <span class="session-duration">30 min</span>
+                <span class="session-title">Exercices 1-2 + Synthèse de la journée</span>
+              </div>
+              <div class="session-body">
+                <p>Mise en pratique autonome des acquis du jour, puis tour de table de synthèse.</p>
+                <ul class="session-points">
+                  <li>Exercice 1 — Hello TSSR : variable, <code style="font-size: 1.1rem;">Write-Host</code>, <code style="font-size: 1.1rem;">-ForegroundColor</code></li>
+                  <li>Exercice 2 — Infos machine : <code style="font-size: 1.1rem;">$env:COMPUTERNAME</code>, <code style="font-size: 1.1rem;">$env:USERNAME</code>, <code style="font-size: 1.1rem;">Get-Date</code></li>
+                  <li>Synthèse : ce qu'on retient, les questions en suspens</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div><!-- /glass-card J1 -->
+    </section>
+
+    <!-- ============================================
+         JOUR 2
+         ============================================ -->
+    <section class="section-block" id="jour2" aria-labelledby="j2-title">
+      <div class="section-number" data-day="2">Jour 2 — </div>
+      <div class="section-title">
+        <div class="section-icon orange" aria-hidden="true"><i class="bi bi-2-circle-fill"></i></div>
+        <h2 id="j2-title">Scripts, exercices & premier projet</h2>
+      </div>
+
+      <div class="day-header jour2 fade-in">
+        <div class="day-number">Jour 2 · 8h45 → 16h30</div>
+        <h3 class="day-title">Variables, boucles, cas métier et Diagnostic-TSSR.ps1</h3>
+        <div class="day-meta">
+          <span class="level-pill pill-debutant"><i class="bi bi-mortarboard-fill"></i> Niveau Débutant</span>
+          <span class="day-meta-item"><i class="bi bi-clock-fill"></i> 7h de formation effective</span>
+          <span class="day-meta-item"><i class="bi bi-terminal-fill"></i> Cours débutant — Modules 5 à 8</span>
+          <span class="day-meta-item"><i class="bi bi-file-earmark-code-fill"></i> Projet : Diagnostic-TSSR.ps1</span>
+        </div>
+      </div>
+
+      <div class="glass-card fade-in">
+
+        <div class="timeline-half-title matin">
+          <i class="bi bi-brightness-high-fill"></i> Matin — 08h45 à 12h00
+        </div>
+
+        <div class="timeline">
+
+          <div class="session-block type-bilan">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">08h45</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Rappel</span>
+                <span class="session-duration">15 min</span>
+                <span class="session-title">Rappel Jour 1 — Quiz rapide</span>
+              </div>
+              <div class="session-body">
+                <p>5 questions orales pour ancrer les acquis de la veille. Le formateur lève les incompréhensions avant de poursuivre.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="session-block type-tp">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">09h00</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Cours + TP</span>
+                <span class="session-duration">1h45</span>
+                <span class="session-title">05 — Écrire ses premiers scripts</span>
+              </div>
+              <div class="session-body">
+                <p>Variables, conditions, boucles et politique d'exécution : les briques de tout script PowerShell.</p>
+                <ul class="session-points">
+                  <li>Variables <code style="font-size: 1.1rem;">$nom</code>, types implicites, interpolation dans les chaînes</li>
+                  <li><code style="font-size: 1.1rem;">if / else / elseif</code> : conditions et opérateurs de comparaison</li>
+                  <li><code style="font-size: 1.1rem;">foreach</code> et <code style="font-size: 1.1rem;">for</code> : boucler sur des collections</li>
+                  <li>Politique d'exécution : <code style="font-size: 1.1rem;">Set-ExecutionPolicy RemoteSigned</code></li>
+                  <li><strong>TP :</strong> écrire un script qui teste 3 serveurs et affiche OK/KO</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="break-block">
+            <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+            <span class="break-time">10h30 – 10h45</span>
+            <span class="break-label">☕ Pause</span>
+            <span class="break-duration">15 min</span>
+          </div>
+
+          <div class="session-block type-demo">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">10h45</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Démo + CM</span>
+                <span class="session-duration">1h15</span>
+                <span class="session-title">06 — Cas concrets métier TSSR</span>
+              </div>
+              <div class="session-body">
+                <p>Le formateur présente des scripts réels utilisés en entreprise. Les stagiaires les exécutent et les adaptent.</p>
+                <ul class="session-points">
+                  <li>Diagnostic rapide d'un poste : nom machine, utilisateur, OS, uptime avec <code style="font-size: 1.1rem;">Get-CimInstance</code></li>
+                  <li>Surveillance des ressources : top 5 processus RAM, espace disque, services arrêtés</li>
+                  <li>Gestion utilisateurs locaux : <code style="font-size: 1.1rem;">Get-LocalUser</code>, <code style="font-size: 1.1rem;">New-LocalUser</code>, <code style="font-size: 1.1rem;">Get-LocalGroupMember</code></li>
+                  <li>Variables d'environnement : <code style="font-size: 1.1rem;">$env:COMPUTERNAME</code>, <code style="font-size: 1.1rem;">$env:USERNAME</code>, <code style="font-size: 1.1rem;">$env:USERPROFILE</code></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="break-block">
+          <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+          <span class="break-time">12h00 – 12h45</span>
+          <span class="break-label">🍽️ Pause déjeuner</span>
+          <span class="break-duration">45 min</span>
+        </div>
+
+        <div class="timeline-half-title apresmidi">
+          <i class="bi bi-moon-fill"></i> Après-midi — 12h45 à 16h30
+        </div>
+
+        <div class="timeline">
+
+          <div class="session-block type-exercice">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">12h45</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Exercices</span>
+                <span class="session-duration">1h30</span>
+                <span class="session-title">07 — Exercices 3 à 6 : pratique autonome</span>
+              </div>
+              <div class="session-body">
+                <p>Les stagiaires travaillent en autonomie. Le formateur circule, aide et débriefe chaque solution.</p>
+                <ul class="session-points">
+                  <li>Exercice 3 — Test de connectivité : ping 8.8.8.8, message coloré vert/rouge</li>
+                  <li>Exercice 4 — Top 3 processus RAM : pipeline, <code style="font-size: 1.1rem;">Sort-Object</code>, propriété calculée Mo</li>
+                  <li>Exercice 5 — Surveiller un dossier : <code style="font-size: 1.1rem;">Get-ChildItem *.log</code> trié par date</li>
+                  <li>Exercice 6 — Rapport multi-cibles : boucle <code style="font-size: 1.1rem;">foreach</code>, <code style="font-size: 1.1rem;">PSCustomObject</code>, <code style="font-size: 1.1rem;">Format-Table</code></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="break-block">
+            <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+            <span class="break-time">14h00 – 14h10</span>
+            <span class="break-label">☕ Pause</span>
+            <span class="break-duration">10 min</span>
+          </div>
+
+          <div class="session-block type-exercice">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">14h10</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Exercices</span>
+                <span class="session-duration">30 min</span>
+                <span class="session-title">Exercices 7-8 : audit disque et export CSV</span>
+              </div>
+              <div class="session-body">
+                <ul class="session-points">
+                  <li>Exercice 7 — Audit espace disque : <code style="font-size: 1.1rem;">Get-Volume</code>, alertes rouge si &lt;10%, filtre <code style="font-size: 1.1rem;">Size -gt 0</code></li>
+                  <li>Exercice 8 — Export CSV d'audit : services Stopped + StartType Automatic → <code style="font-size: 1.1rem;">Export-Csv</code></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="break-block">
+            <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+            <span class="break-time">15h30 – 15h40</span>
+            <span class="break-label">☕ Pause</span>
+            <span class="break-duration">10 min</span>
+          </div>
+
+          <div class="session-block type-projet">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">15h40</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Projet</span>
+                <span class="session-duration">1h15</span>
+                <span class="session-title">🏆 Projet 1 — Diagnostic-TSSR.ps1</span>
+              </div>
+              <div class="session-body">
+                <p>Construction guidée du premier outil métier complet : un script de diagnostic système qui regroupe tout le niveau débutant.</p>
+                <ul class="session-points">
+                  <li>Section Machine : nom, OS, uptime avec <code style="font-size: 1.1rem;">Get-CimInstance Win32_OperatingSystem</code></li>
+                  <li>Section Réseau : IP, ping 3 cibles, affichage coloré</li>
+                  <li>Section Disques : tous les volumes, alerte rouge/jaune/vert</li>
+                  <li>Section Processus : top 5 RAM avec <code style="font-size: 1.1rem;">Format-Table</code></li>
+                  <li>Section Services : services auto arrêtés</li>
+                  <li>Test live sur le poste + présentation en binôme</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         JOUR 3
+         ============================================ -->
+    <section class="section-block" id="jour3" aria-labelledby="j3-title">
+      <div class="section-number" data-day="3">Jour 3 — </div>
+      <div class="section-title">
+        <div class="section-icon cyan" aria-hidden="true"><i class="bi bi-3-circle-fill"></i></div>
+        <h2 id="j3-title">PowerShell Intermédiaire — Pipeline & Fonctions</h2>
+      </div>
+
+      <div class="day-header jour3 fade-in">
+        <div class="day-number">Jour 3 · 8h45 → 16h30</div>
+        <h3 class="day-title">Objets, fonctions paramétrées, gestion d'erreurs et automatisation</h3>
+        <div class="day-meta">
+          <span class="level-pill pill-intermediaire"><i class="bi bi-bar-chart-fill"></i> Niveau Intermédiaire</span>
+          <span class="day-meta-item"><i class="bi bi-clock-fill"></i> 7h de formation effective</span>
+          <span class="day-meta-item"><i class="bi bi-terminal-fill"></i> Cours intermédiaire — Modules 1 à 6</span>
+          <span class="day-meta-item"><i class="bi bi-cpu-fill"></i> 100 % Windows 10/11 natif</span>
+        </div>
+      </div>
+
+      <div class="glass-card fade-in">
+
+        <div class="timeline-half-title matin">
+          <i class="bi bi-brightness-high-fill"></i> Matin — 08h45 à 12h00
+        </div>
+
+        <div class="timeline">
+
+          <div class="session-block type-bilan">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">08h45</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Transition</span>
+                <span class="session-duration">30 min</span>
+                <span class="session-title">Bilan Jours 1-2 & entrée en niveau intermédiaire</span>
+              </div>
+              <div class="session-body">
+                <p>Retour sur le projet <code style="font-size: 1.1rem;">Diagnostic-TSSR.ps1</code>, mise en contexte entreprise, présentation des nouvelles attentes.</p>
+                <ul class="session-points">
+                  <li>Ce que vous savez déjà : forces et points à consolider</li>
+                  <li>Ce que sait faire un technicien intermédiaire en production</li>
+                  <li>Introduction aux nouveaux patterns : objets, fonctions, erreurs</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="session-block type-tp">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">09h15</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Cours + TP</span>
+                <span class="session-duration">1h30</span>
+                <span class="session-title">02 — Pipeline avancé et objets PowerShell</span>
+              </div>
+              <div class="session-body">
+                <p>Comprendre que PowerShell transmet des objets et non du texte : c'est ce qui le rend si puissant.</p>
+                <ul class="session-points">
+                  <li>Pipeline multi-étapes : <code>Where-Object</code> avec critères combinés (<code>-and</code>, <code>-like</code>)</li>
+                  <li>Propriétés calculées <code>@{N=...; E={...}}</code> — la technique avancée la plus utile</li>
+                  <li><code>PSCustomObject</code> : créer ses propres objets structurés pour les rapports</li>
+                  <li><code>Sort-Object</code>, <code>Group-Object</code>, <code>Measure-Object</code></li>
+                  <li><strong>TP :</strong> construire un rapport PSCustomObject des 5 processus les plus gourmands</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="break-block">
+            <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+            <span class="break-time">10h30 – 10h45</span>
+            <span class="break-label">☕ Pause</span>
+            <span class="break-duration">15 min</span>
+          </div>
+
+          <div class="session-block type-tp">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">10h45</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Cours + TP</span>
+                <span class="session-duration">1h15</span>
+                <span class="session-title">03 — Fichiers, logs et archivage automatisés</span>
+              </div>
+              <div class="session-body">
+                <p>Au-delà de la navigation : analyser des logs, filtrer sur des critères de date et de contenu, nettoyer automatiquement.</p>
+                <ul class="session-points">
+                  <li>Recherche multicritère : fichiers par extension, taille, date de modification</li>
+                  <li><code>Get-Content</code> + <code>Select-String</code> : lire et filtrer les logs</li>
+                  <li><code>-Tail 50</code>, <code>Out-File</code> avec horodatage</li>
+                  <li>Nettoyage planifié : fichiers .tmp de plus de 30 jours avec <code>-WhatIf</code></li>
+                  <li><strong>TP :</strong> extraire les lignes ERROR/WARNING d'un log et les exporter</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="break-block">
+          <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+          <span class="break-time">12h00 – 12h45</span>
+          <span class="break-label">🍽️ Pause déjeuner</span>
+          <span class="break-duration">45 min</span>
+        </div>
+
+        <div class="timeline-half-title apresmidi">
+          <i class="bi bi-moon-fill"></i> Après-midi — 12h45 à 16h30
+        </div>
+
+        <div class="timeline">
+
+          <div class="session-block type-tp">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">12h45</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Cours + TP</span>
+                <span class="session-duration">45 min</span>
+                <span class="session-title">04 — Réseau avancé et tests multi-cibles</span>
+              </div>
+              <div class="session-body">
+                <p>Tester plusieurs hôtes et plusieurs ports en une seule passe, mapper les résultats à un rapport structuré.</p>
+                <ul class="session-points">
+                  <li><code>Test-NetConnection -Port</code> : vérifier HTTP, HTTPS, SMB, RDP</li>
+                  <li><code>Get-NetIPConfiguration</code> : vue complète IP/DNS/passerelle par interface</li>
+                  <li><code>Get-NetTCPConnection</code> : connexions TCP actives</li>
+                  <li><strong>TP :</strong> script qui teste 4 hôtes sur 2 ports et exporte un tableau PSCustomObject</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="break-block">
+            <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+            <span class="break-time">14h00 – 14h10</span>
+            <span class="break-label">☕ Pause</span>
+            <span class="break-duration">10 min</span>
+          </div>
+
+          <div class="session-block type-tp">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">14h10</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Cours + TP</span>
+                <span class="session-duration">1h30</span>
+                <span class="session-title">05 — Fonctions, paramètres et gestion d'erreurs</span>
+              </div>
+              <div class="session-body">
+                <p>Écrire du code réutilisable, robuste et professionnel : la plus grande progression qualitative du niveau intermédiaire.</p>
+                <ul class="session-points">
+                  <li>Déclarer une fonction : <code>function Nom { }</code>, portée des variables</li>
+                  <li>Bloc <code>param</code> : <code>[Parameter(Mandatory)]</code>, valeurs par défaut, <code>[switch]</code></li>
+                  <li><code>try / catch / finally</code> et <code>-ErrorAction Stop</code></li>
+                  <li>Différencier les types d'erreur pour des messages précis</li>
+                  <li><strong>TP :</strong> créer <code>Test-PortsServeur</code> avec param obligatoire et gestion d'erreur</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="break-block">
+            <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+            <span class="break-time">15h30 – 15h40</span>
+            <span class="break-label">☕ Pause</span>
+            <span class="break-duration">10 min</span>
+          </div>
+
+          <div class="session-block type-exercice">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">15h40</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Démo + Exercices</span>
+                <span class="session-duration">1h00</span>
+                <span class="session-title">06 — Cas métier + Exercices 1 à 3</span>
+              </div>
+              <div class="session-body">
+                <p>Démonstration des cas métier intermédiaires, puis mise en pratique autonome sur les premiers exercices.</p>
+                <ul class="session-points">
+                  <li>Démo : <code>Invoke-AuditMachine</code>, <code>Check-ServicesCritiques</code>, <code>Start-Job</code></li>
+                  <li>Exercice 1 — Rapport processus gourmands avec colonnes personnalisées</li>
+                  <li>Exercice 2 — Inventaire des disques avec alertes colorées</li>
+                  <li>Exercice 3 — Fonction <code>Test-PortsServeur</code> paramétrée</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         JOUR 4
+         ============================================ -->
+    <section class="section-block" id="jour4" aria-labelledby="j4-title">
+      <div class="section-number" data-day="4">Jour 4 — </div>
+      <div class="section-title">
+        <div class="section-icon purple" aria-hidden="true"><i class="bi bi-4-circle-fill"></i></div>
+        <h2 id="j4-title">Intermédiaire fin + Expert — Modules, Pester, HTML, DSC</h2>
+      </div>
+
+      <div class="day-header jour4 fade-in">
+        <div class="day-number">Jour 4 · 8h45 → 16h30</div>
+        <h3 class="day-title">Finalisation intermédiaire, montée en expert et projets finaux</h3>
+        <div class="day-meta">
+          <span class="level-pill pill-intermediaire"><i class="bi bi-bar-chart-fill"></i> Intermédiaire</span>
+          <span class="level-pill pill-expert"><i class="bi bi-stars"></i> Expert</span>
+          <span class="day-meta-item"><i class="bi bi-clock-fill"></i> 7h de formation effective</span>
+          <span class="day-meta-item"><i class="bi bi-file-earmark-code-fill"></i> 2 projets finaux</span>
+        </div>
+      </div>
+
+      <div class="glass-card fade-in">
+
+        <div class="timeline-half-title matin">
+          <i class="bi bi-brightness-high-fill"></i> Matin — 08h45 à 12h00
+        </div>
+
+        <div class="timeline">
+
+          <div class="session-block type-bilan">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">08h45</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Rappel</span>
+                <span class="session-duration">15 min</span>
+                <span class="session-title">Rappel Jour 3 — Correction des exercices 1-3</span>
+              </div>
+              <div class="session-body">
+                <p>Retour collectif sur les exercices de la veille. Le formateur présente la correction et répond aux questions.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="session-block type-exercice">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">09h00</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Exercices</span>
+                <span class="session-duration">1h00</span>
+                <span class="session-title">Exercices intermédiaires 4 à 8</span>
+              </div>
+              <div class="session-body">
+                <p>Finalisation du bloc exercices intermédiaires en autonomie puis correction collective.</p>
+                <ul class="session-points">
+                  <li>Exercice 4 — Extraction erreurs journaux Windows (<code>Get-EventLog</code>, export CSV)</li>
+                  <li>Exercice 5 — Nettoyage fichiers temporaires avec total Mo récupérables</li>
+                  <li>Exercice 6 — <code>Export-RapportServices</code> avec <code>try/catch</code> et CSV</li>
+                  <li>Exercice 7 — Onboarding utilisateur : <code>New-LocalUser</code> + dossier + groupe</li>
+                  <li>Exercice 8 — Surveillance réseau multi-hôtes horodatée sur 3 itérations</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="break-block">
+            <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+            <span class="break-time">10h30 – 10h45</span>
+            <span class="break-label">☕ Pause</span>
+            <span class="break-duration">15 min</span>
+          </div>
+
+          <div class="session-block type-projet">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">10h45</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Projet</span>
+                <span class="session-duration">30 min</span>
+                <span class="session-title">🏆 Projet 2 — Admin-TSSR.ps1 : construction et test</span>
+              </div>
+              <div class="session-body">
+                <p>Assemblage guidé du projet intermédiaire : un outil avec menu console interactif.</p>
+                <ul class="session-points">
+                  <li>Menu <code>do/while/switch</code> : navigation par numéro</li>
+                  <li>Intégration des 4 fonctions : audit système, bilan réseau, services, export CSV</li>
+                  <li>Test live et ajustements collectifs</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="session-block type-cm">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">11h15</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Cours + Démo</span>
+                <span class="session-duration">1h30</span>
+                <span class="session-title">Expert 02 — Modules PowerShell (.psm1 / .psd1) et classes</span>
+              </div>
+              <div class="session-body">
+                <p>Transition vers l'architecture expert : distribuer ses fonctions comme un professionnel.</p>
+                <ul class="session-points">
+                  <li>Créer un fichier <code>TSSRTools.psm1</code> avec <code>Export-ModuleMember</code></li>
+                  <li>Générer un manifeste avec <code>New-ModuleManifest</code> (<code>.psd1</code>)</li>
+                  <li>Installer et importer le module : <code>Import-Module -Force</code></li>
+                  <li>Classes PowerShell (v5.1 natif) : constructeur, méthodes, utilisation</li>
+                  <li><strong>Démo :</strong> transformer les fonctions des jours précédents en module réutilisable</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="break-block">
+          <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+          <span class="break-time">12h00 – 12h45</span>
+          <span class="break-label">🍽️ Pause déjeuner</span>
+          <span class="break-duration">45 min</span>
+        </div>
+
+        <div class="timeline-half-title apresmidi">
+          <i class="bi bi-moon-fill"></i> Après-midi — 12h45 à 16h30
+        </div>
+
+        <div class="timeline">
+
+          <div class="session-block type-cm">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">12h45</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Cours + TP</span>
+                <span class="session-duration">1h15</span>
+                <span class="session-title">Expert 03-05 — Registre, journaux, planificateur, comptes et TCP</span>
+              </div>
+              <div class="session-body">
+                <p>Tour d'horizon accéléré des techniques expert — toutes 100 % natives Windows 10/11.</p>
+                <ul class="session-points">
+                  <li>Registre : <code>Get/Set-ItemProperty</code>, <code>Test-Path</code> HKCU / HKLM</li>
+                  <li>Journaux avancés : <code>Get-WinEvent -FilterHashtable</code>, <code>Write-EventLog</code></li>
+                  <li>Planificateur : <code>New-ScheduledTaskAction/Trigger/Settings</code>, <code>Register-ScheduledTask</code> avec droits SYSTEM</li>
+                  <li>Comptes locaux avancés : audit sécurité, <code>PasswordNeverExpires</code>, <code>LastLogon</code></li>
+                  <li>TCP/processus : <code>Get-NetTCPConnection</code> mappé aux processus avec <code>Get-Process -Id</code></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="break-block">
+            <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+            <span class="break-time">14h00 – 14h10</span>
+            <span class="break-label">☕ Pause</span>
+            <span class="break-duration">10 min</span>
+          </div>
+
+          <div class="session-block type-demo">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">14h10</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Démo + CM</span>
+                <span class="session-duration">45 min</span>
+                <span class="session-title">Expert 05 — Pester, rapports HTML et introduction DSC</span>
+              </div>
+              <div class="session-body">
+                <p>Les trois piliers de la qualité expert : tester son code, livrer des rapports professionnels, garantir l'état d'un poste.</p>
+                <ul class="session-points">
+                  <li><strong>Pester</strong> — <code>Install-Module Pester</code>, <code>Describe/It/Should</code>, <code>Invoke-Pester -Output Detailed</code></li>
+                  <li><strong>HTML</strong> — <code>ConvertTo-Html</code> avec CSS inline, <code>Invoke-Item</code> pour l'ouvrir dans le navigateur</li>
+                  <li><strong>DSC</strong> — <code>Configuration</code>, ressources <code>Service / File / Registry</code>, <code>Test-DscConfiguration</code>, <code>Start-DscConfiguration</code></li>
+                  <li>Cas métier : onboarding CSV, alertes <code>Write-EventLog</code>, <code>Start-Transcript</code></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="break-block">
+            <i class="bi bi-cup-hot-fill" aria-hidden="true"></i>
+            <span class="break-time">15h30 – 15h40</span>
+            <span class="break-label">☕ Pause</span>
+            <span class="break-duration">10 min</span>
+          </div>
+
+          <div class="session-block type-projet">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">15h40</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Projet</span>
+                <span class="session-duration">45 min</span>
+                <span class="session-title">🏆 Projet 3 — AuditExpert-TSSR.ps1 : rapport HTML complet</span>
+              </div>
+              <div class="session-body">
+                <p>Le projet final expert : un outil d'audit système en 5 fonctions, générant un rapport HTML stylisé, avec transcription et planifiable.</p>
+                <ul class="session-points">
+                  <li>5 fonctions HTML : comptes locaux, services, disques, connexions TCP, erreurs journaux</li>
+                  <li>Assemblage <code>here-string</code> + <code>Out-File</code> + <code>Invoke-Item</code> → rapport dans le navigateur</li>
+                  <li><code>Start/Stop-Transcript</code> pour la traçabilité complète</li>
+                  <li>Test sur le poste, lecture du rapport HTML, présentation collective</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="session-block type-bilan">
+            <div class="session-time">
+              <span class="time-dot"></span>
+              <span class="time-label">16h00</span>
+            </div>
+            <div class="session-card">
+              <div class="session-header">
+                <span class="session-type-badge">Bilan</span>
+                <span class="session-duration">30 min</span>
+                <span class="session-title">🎓 Bilan des 4 jours — Perspectives & certifications</span>
+              </div>
+              <div class="session-body">
+                <p>Tour de table de clôture, feuille de route personnelle, ouvertures professionnelles.</p>
+                <ul class="session-points">
+                  <li>Ce que vous avez accompli : 3 niveaux, 3 projets, 24+ exercices</li>
+                  <li>Prochaines étapes : <code>Register-ScheduledTask</code>, Azure PowerShell, Ansible</li>
+                  <li>Certifications visées : <strong>AZ-104</strong> (Azure Administrator), <strong>MS-102</strong> (M365)</li>
+                  <li>Ressources conseillées : Microsoft Learn, SS64, Reddit r/PowerShell, Pester.dev</li>
+                  <li>Tour de table : ce que chacun retient, ce qu'il va appliquer dès lundi</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         OBJECTIFS TERMINAUX
+         ============================================ -->
+    <section class="section-block" id="objectifs" aria-labelledby="obj-title">
+      <div class="section-number">Bilan — Objectifs atteints</div>
+      <div class="section-title">
+        <div class="section-icon green" aria-hidden="true"><i class="bi bi-trophy-fill"></i></div>
+        <h2 id="obj-title">Ce que les stagiaires savent faire à l'issue des 4 jours</h2>
+      </div>
+
+      <div class="glass-card fade-in">
+        <h3>🎯 Compétences opérationnelles acquises</h3>
+        <p>
+          À l'issue de cette formation, chaque stagiaire TSSR est capable d'<strong>utiliser PowerShell
+          en situation réelle</strong>, sans aide, sur n'importe quel poste Windows 10/11.
+        </p>
+
+        <div class="obj-grid">
+          <div class="obj-card">
+            <span class="obj-card-icon">🔵</span>
+            <div class="obj-card-title">Explorer et piloter Windows</div>
+            <p class="obj-card-desc">Naviguer dans le système, gérer les fichiers, processus et services avec les cmdlets fondamentales.</p>
+          </div>
+          <div class="obj-card">
+            <span class="obj-card-icon">🌐</span>
+            <div class="obj-card-title">Diagnostiquer le réseau</div>
+            <p class="obj-card-desc">Tester la connectivité, auditer les ports, analyser les connexions TCP actives et les mapper aux processus.</p>
+          </div>
+          <div class="obj-card">
+            <span class="obj-card-icon">⚙️</span>
+            <div class="obj-card-title">Écrire des scripts robustes</div>
+            <p class="obj-card-desc">Variables, boucles, fonctions paramétrées, gestion d'erreurs <code>try/catch</code> et modules réutilisables.</p>
+          </div>
+          <div class="obj-card">
+            <span class="obj-card-icon">📊</span>
+            <div class="obj-card-title">Générer des rapports professionnels</div>
+            <p class="obj-card-desc">Exporter en CSV et HTML stylisé, prêts à être remis à un chef de projet ou à la direction.</p>
+          </div>
+          <div class="obj-card">
+            <span class="obj-card-icon">🧪</span>
+            <div class="obj-card-title">Valider avant de déployer</div>
+            <p class="obj-card-desc">Écrire des tests Pester pour garantir le comportement de ses scripts. Simuler avec <code>-WhatIf</code>.</p>
+          </div>
+          <div class="obj-card">
+            <span class="obj-card-icon">🤖</span>
+            <div class="obj-card-title">Automatiser sans surveillance</div>
+            <p class="obj-card-desc">Planifier des tâches SYSTEM, configurer DSC, écrire des alertes dans les journaux Windows.</p>
+          </div>
+          <div class="obj-card">
+            <span class="obj-card-icon">👤</span>
+            <div class="obj-card-title">Administrer les comptes</div>
+            <p class="obj-card-desc">Créer, auditer et provisionner des comptes locaux depuis un CSV. Gérer les groupes et les droits.</p>
+          </div>
+          <div class="obj-card">
+            <span class="obj-card-icon">📦</span>
+            <div class="obj-card-title">Structurer son code</div>
+            <p class="obj-card-desc">Créer des modules <code>.psm1/.psd1</code>, utiliser les classes et les patterns experts de production.</p>
+          </div>
+        </div>
+
+        <h3 class="mt-4">📦 Les trois livrables produits</h3>
+        <div class="table-responsive">
+          <table class="recap-table" aria-label="Livrables de la formation">
+            <thead>
+              <tr>
+                <th scope="col">Projet</th>
+                <th scope="col">Script</th>
+                <th scope="col">Ce qu'il fait</th>
+                <th scope="col">Niveau</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Projet 1</strong></td>
+                <td><code>Diagnostic-TSSR.ps1</code></td>
+                <td>Rapport console complet : machine, réseau, disques, processus, services</td>
+                <td><span class="level-pill pill-debutant">Débutant</span></td>
+              </tr>
+              <tr>
+                <td><strong>Projet 2</strong></td>
+                <td><code>Admin-TSSR.ps1</code></td>
+                <td>Outil avec menu interactif, 4 fonctions modulaires, export CSV horodaté</td>
+                <td><span class="level-pill pill-intermediaire">Intermédiaire</span></td>
+              </tr>
+              <tr>
+                <td><strong>Projet 3</strong></td>
+                <td><code>AuditExpert-TSSR.ps1</code></td>
+                <td>Audit complet en 5 fonctions → rapport HTML stylisé dans le navigateur + transcript</td>
+                <td><span class="level-pill pill-expert">Expert</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-tip mt-4">
+          <i class="bi bi-bookmark-heart-fill" aria-hidden="true"></i>
+          <div>
+            <div class="callout-title">Message aux formateurs</div>
+            Les codes d'accès par défaut sont : <strong>exercices → <code>MODE83</code></strong> ·
+            <strong>projet débutant → <code>DIAG83</code></strong> ·
+            <strong>projet intermédiaire → <code>ADMIN83</code></strong> ·
+            <strong>projet expert → <code>AUDIT83</code></strong>.
+            Ces codes peuvent être modifiés dans le JavaScript de chaque page (rechercher <code>sha256('...')</code>).
+            L'installation de Pester au Jour 4 nécessite une connexion Internet :
+            <code>Install-Module Pester -Force -SkipPublisherCheck</code>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+  </main>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-brand">
+        <i class="bi bi-calendar3 me-2" aria-hidden="true"></i>Déroulé Pédagogique PowerShell TSSR — 4 Jours
+      </div>
+      <p class="footer-text">
+        Ressource pédagogique pour la formation <strong>Technicien Supérieur Systèmes et Réseaux</strong>
+      </p>
+      <p class="footer-text mb-0">
+        <i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>MODE 83 — Centre de formation digital, Draguignan (Var)
+      </p>
+      <div class="footer-meta">
+        © 2026 — Formation TSSR · Créé avec soin pour les formateurs et les stagiaires<br>
+        <span class="mt-2 d-inline-block">
+          <i class="bi bi-universal-access-circle me-1" aria-hidden="true"></i>Accessibilité WCAG AA ·
+          <i class="bi bi-speedometer2 me-1 ms-2" aria-hidden="true"></i>Optimisé Lighthouse ·
+          <i class="bi bi-code-slash me-1 ms-2" aria-hidden="true"></i>HTML5 + Bootstrap 5.3.0
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Retour en haut de la page" title="Retour en haut">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Bootstrap 5.3.0 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+
+
+  <script src="js/script.js"></script>
+
+  <script>
+    
+  </script>
+
+  <!-- Jour mise à jour -->
+
+  <script>
+  
+</script>
+
+</body>
+</html>
